@@ -2,7 +2,8 @@
 <software>
     <metadata>
         <name>eZ Publish Universal Search</name>
-        <version>1.0</version>
+        <version>0.0.0.1</version>
+        <status>community</status>
         <copyright>Copyright (C) 2003-2014 xrow GmbH</copyright>
         <license>GPL</license>
         <info_url>https://github.com/xrowgmbh/xrowuniversalsearch</info_url>
